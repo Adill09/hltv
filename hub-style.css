@@ -1,0 +1,58 @@
+body {
+    background: #1b1e21;
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.hub-container { width: 800px; text-align: center; }
+.hub-title { font-size: 32px; margin-bottom: 40px; text-transform: uppercase; letter-spacing: 2px; }
+
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.player-entry {
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.player-entry:hover {
+    transform: translateY(-10px);
+}
+
+.player-preview {
+    position: relative;
+    background: #23272b;
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.player-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(30%);
+}
+
+.preview-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.preview-nick { font-size: 20px; font-weight: 700; }
+.preview-rating { color: #5cb85c; font-size: 14px; font-weight: 600; }
